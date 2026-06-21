@@ -1,0 +1,16 @@
+Text,Sentiment
+This product is amazing and worth the money,Positive
+"Worst quality ever, I want a refund",Negative
+"Average product, nothing special",Positive
+I love this new phone update!,Positive
+"I hate the new app design, it's terrible",Negative
+The event was okay not bad,Positive
+Government announces excellent new policy,Positive
+Economic crisis is affecting people badly,Negative
+Neutral news with no strong impact,Negative
+Very happy with the service,Positive
+Completely disappointed with the results,Negative
+It is fine I guess,Positive
+Excellent customer support and service,Positive
+Very bad experience with delivery,Negative
+Product is decent and usable,Positive
